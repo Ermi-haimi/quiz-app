@@ -1,7 +1,12 @@
 import "./App.css";
+import Questions from "./Questions";
 
 function App() {
-  return <></>;
+  return (
+    <>
+      <Questions />
+    </>
+  );
 }
 
 export default App;
